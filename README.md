@@ -158,6 +158,19 @@ Cybersecurity study notes and technical learning material.
 
 > *A learning and working toolkit, not a claim of expert-level proficiency in every listed area.*
 
+<div align="center">
+
+<h3><samp>&#9656;&nbsp;TRYHACKME ACHIEVEMENTS</samp></h3>
+
+<a href="https://tryhackme.com/p/Omega0504"><img src="https://img.shields.io/badge/TRYHACKME-Omega0504-88CC14?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=05070c" alt="TryHackMe profile" /></a>
+<img src="https://tryhackme-badges.s3.amazonaws.com/Omega0504.png" alt="TryHackMe badges" />
+
+<br>
+
+<a href="https://tryhackme.com/p/Omega0504"><img src="https://img.shields.io/badge/VIEW_FULL_PROFILE-88CC14?style=flat-square&labelColor=05070c" alt="View full TryHackMe profile" /></a>
+
+</div>
+
 <img src="assets/rule.svg" width="100%" alt="" />
 
 <h2><samp>&#9608;&#9617;&nbsp;&nbsp;06 &#8212; TELEMETRY</samp></h2>
