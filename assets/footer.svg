@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110">
+  <style>
+    .t { font-family: Consolas, 'Courier New', monospace; }
+    .pulse { animation: p 2s ease-in-out infinite; }
+    @keyframes p { 0%,100% { opacity: 0.5; } 50% { opacity: 1; } }
+  </style>
+  <defs>
+    <linearGradient id="fg" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#00ff9c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="110" fill="#05070c"/>
+  <text x="500" y="50" text-anchor="middle" class="t pulse" font-size="22" font-weight="700" fill="url(#fg)">EXPLORE · TEST · UNDERSTAND · SECURE</text>
+  <text x="500" y="80" text-anchor="middle" class="t" font-size="13" fill="#64748b">end of transmission · all testing performed in authorised environments</text>
+</svg>

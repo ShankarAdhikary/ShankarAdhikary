@@ -1,153 +1,99 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2E0854,100:9B5DE5&height=260&section=header&text=SHANKAR%20ADHIKARY&fontSize=58&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=%5B%20OFFENSIVE%20SECURITY%20%7C%20OSINT%20%7C%20BUG%20BOUNTY%20%5D&descAlignY=62&descSize=18" alt="Header banner" width="100%" />
+<img src="assets/hero.svg" width="100%" alt="Shankar Adhikary — offensive security, OSINT, bug bounty" />
 
-<img src="assets/avatar.png" width="180" alt="Shankar Adhikary avatar" style="border-radius:50%; border:3px solid #9B5DE5; box-shadow:0 0 40px #9B5DE5;" />
+<br>
 
-<br/>
+<a href="https://shankar-adhikary-portfolio-2026.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-shankar--adhikary-22d3ee?style=for-the-badge&logo=vercel&logoColor=white&labelColor=05070c" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/adhikaryxshankar"><img src="https://img.shields.io/badge/LINKEDIN-adhikaryxshankar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05070c" alt="LinkedIn" /></a>
+<a href="https://github.com/ShankarAdhikary"><img src="https://img.shields.io/badge/REPOS-browse-00ff9f?style=for-the-badge&logo=github&logoColor=white&labelColor=05070c" alt="GitHub" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=B56CFF&background=00000000&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=90&lines=%3E+Offensive+Security+%7C+OSINT+%7C+CTFs;%3E+Learning+web+application+security;%3E+Building+tools+%26+documenting+what+I+learn;%3E+Explore.+Test.+Understand.+Secure." alt="Typing introduction" />
+<br>
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9B5DE5?style=for-the-badge&logo=vercel&logoColor=white)](https://shankar-adhikary-portfolio-2026.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adhikaryxshankar)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShankarAdhikary)
-[![Profile Views](https://komarev.com/ghpvc/?username=ShankarAdhikary&style=for-the-badge&color=8A2BE2)](https://github.com/ShankarAdhikary)
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF9C?style=flat-square&labelColor=0D1117" /> <img src="https://img.shields.io/badge/CLEARANCE-SCOPE--FIRST-FFD166?style=flat-square&labelColor=0D1117" /> <img src="https://img.shields.io/badge/ENCRYPTION-ETHICAL-B56CFF?style=flat-square&labelColor=0D1117" /> <img src="https://img.shields.io/badge/LOCATION-INDIA-FF6B6B?style=flat-square&labelColor=0D1117" />
+<img src="https://komarev.com/ghpvc/?username=ShankarAdhikary&style=for-the-badge&color=00ff9f&labelColor=05070c&label=RECON+HITS" alt="Profile views" />
+<a href="https://github.com/ShankarAdhikary?tab=followers"><img src="https://img.shields.io/github/followers/ShankarAdhikary?style=for-the-badge&logo=github&logoColor=00ff9f&label=OPERATORS&labelColor=05070c&color=0d1117" alt="Followers" /></a>
+<img src="https://img.shields.io/badge/FOCUS-offensive_security-ff2e5b?style=for-the-badge&labelColor=05070c" alt="Focus" />
+<img src="https://img.shields.io/badge/BASE-INDIA-a78bfa?style=for-the-badge&labelColor=05070c" alt="Base" />
 
 </div>
 
----
+<img src="assets/rule.svg" width="100%" alt="" />
 
-## `01 // IDENTITY`
+<h2><samp>&#9608;&#9617;&nbsp;&nbsp;01 &#8212; IDENTITY</samp></h2>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2800&pause=700&color=00FF9C&background=00000000&center=true&vCenter=true&width=640&height=40&lines=%3E+whoami+--verbose;%3E+cat+mission.txt;%3E+sudo+./hack_responsibly.sh" alt="Terminal typing" />
-
-</div>
-
-```text
-┌──(shankar㉿kali)-[~]
-└─$ whoami --verbose
-
-Handle      : ShankarAdhikary
-Focus       : Offensive Security | OSINT | Bug Bounty
-Education   : B.Tech CSE (Cybersecurity)
-Institution : Rashtriya Raksha University
-Base        : India
-Status      : [ AUTHORISED TESTING ONLY ]
-```
+<img src="assets/whoami.svg" width="100%" alt="whoami --verbose: handle ShankarAdhikary, offensive security, OSINT, bug bounty, B.Tech CSE cybersecurity" />
 
 I am a cybersecurity student focused on understanding how systems fail, validating weaknesses responsibly, and communicating technical findings clearly. I build practical skills through security labs, CTFs, coursework and hands-on projects.
 
-<table>
-<tr>
-<td width="25%" align="center">
+- **Break it:** study web application weaknesses, authentication and authorization logic, network exposure and common misconfigurations in authorised environments.
+- **Automate it:** use scripting to reduce repetitive work in reconnaissance, analysis and security workflows.
+- **Prove it:** reproduce findings, preserve evidence and separate confirmed issues from false positives.
+- **Document it:** write clear notes and walkthroughs so the work can be understood and repeated.
 
-### 💥 BREAK
-Study web application weaknesses, authentication and authorization logic, network exposure and common misconfigurations in authorised environments.
+> Scoped, authorised testing only. All work here is limited to systems, labs and programs where I have permission.
 
-</td>
-<td width="25%" align="center">
+<img src="assets/rule.svg" width="100%" alt="" />
 
-### ⚙️ AUTOMATE
-Use scripting to reduce repetitive work in reconnaissance, analysis and security workflows.
+<h2><samp>&#9608;&#9617;&nbsp;&nbsp;02 &#8212; LIVE DOSSIER</samp></h2>
 
-</td>
-<td width="25%" align="center">
-
-### 🔬 PROVE
-Reproduce findings, preserve evidence and distinguish confirmed issues from false positives.
-
-</td>
-<td width="25%" align="center">
-
-### 📝 DOCUMENT
-Write clear notes and walkthroughs so the work can be understood and repeated.
-
-</td>
-</tr>
-</table>
-
-> 🔐 **Ethics first:** All testing is limited to systems, labs and programs where I have explicit permission.
-
----
-
-## `02 // LIVE DOSSIER`
-
-The portfolio is the companion to this README: project work, experiments and learning milestones in one place.
+This README is the index. The **[portfolio](https://shankar-adhikary-portfolio-2026.netlify.app/)** holds the full case file: project work, experiments, notes and learning milestones.
 
 <div align="center">
 
-[![Open Portfolio](https://img.shields.io/badge/▶%20OPEN%20LIVE%20PORTFOLIO-9B5DE5?style=for-the-badge&logo=vercel&logoColor=white)](https://shankar-adhikary-portfolio-2026.netlify.app/)
+<table>
+<tr>
+<td width="20%" align="center"><a href="https://shankar-adhikary-portfolio-2026.netlify.app/"><samp><b>WORK</b></samp></a><br><sub>Projects &amp; experiments</sub></td>
+<td width="20%" align="center"><a href="https://shankar-adhikary-portfolio-2026.netlify.app/"><samp><b>NOTES</b></samp></a><br><sub>Security learning</sub></td>
+<td width="20%" align="center"><a href="#05--arsenal"><samp><b>TOOLKIT</b></samp></a><br><sub>Tools I am learning</sub></td>
+<td width="20%" align="center"><a href="#06--telemetry"><samp><b>ACTIVITY</b></samp></a><br><sub>Repos &amp; contributions</sub></td>
+<td width="20%" align="center"><a href="#08--channels"><samp><b>CONTACT</b></samp></a><br><sub>Collaboration</sub></td>
+</tr>
+</table>
 
 </div>
 
-| 🗂️ SECTION | 📌 WHAT YOU'LL FIND |
-|:---|:---|
-| **WORK** | Security projects, experiments and development |
-| **NOTES** | Cybersecurity learning notes and technical documentation |
-| **TOOLKIT** | Languages, platforms and security tools I am learning |
-| **ACTIVITY** | GitHub repositories and contribution activity |
-| **CONTACT** | Professional links and collaboration |
+<img src="assets/rule.svg" width="100%" alt="" />
 
----
+<h2><samp>&#9608;&#9617;&nbsp;&nbsp;03 &#8212; OPERATING PROCEDURE</samp></h2>
 
-## `03 // ATTACK METHODOLOGY`
+<img src="assets/ops-chain.svg" width="100%" alt="Pipeline: scope, recon, enumerate, test, verify, document, report, retest" />
 
-```text
-  ┌─────────┐   ┌─────────┐   ┌───────────┐   ┌─────────┐
-  │ 🎯 SCOPE│──▶│ 🔍 RECON│──▶│ 🗺️ ENUMERATE│──▶│ 🧪 TEST │
-  └─────────┘   └─────────┘   └───────────┘   └────┬────┘
-       ▲                                           │
-       │                                           ▼
-  ┌─────────┐   ┌───────────┐   ┌─────────┐   ┌─────────┐
-  │ 🔁RETEST│◀──│ 📢 REPORT │◀──│ 📝 DOCUM│◀──│ ✅VERIFY│
-  └─────────┘   └───────────┘   └─────────┘   └─────────┘
-```
+| Phase | What actually happens |
+| :--- | :--- |
+| **Scope** | Confirm the target, permission, boundaries and assumptions before anything runs. |
+| **Recon** | Gather relevant passive and active information within scope. |
+| **Enumerate** | Map services, endpoints, parameters and exposed functionality. |
+| **Test** | Validate suspected weaknesses carefully in an authorised environment. |
+| **Verify** | Reproduce the behaviour and eliminate false positives. |
+| **Document** | Record steps, evidence, impact and limitations. |
+| **Report** | Explain the finding clearly, including practical remediation. |
+| **Retest** | Confirm whether the proposed fix resolves the issue. |
 
-| PHASE | WHAT HAPPENS |
-|:---|:---|
-| 🎯 **Scope** | Confirm the target, permission, boundaries and assumptions. |
-| 🔍 **Recon** | Gather relevant passive and active information within scope. |
-| 🗺️ **Enumerate** | Map services, endpoints, parameters and exposed functionality. |
-| 🧪 **Test** | Validate suspected weaknesses carefully in an authorised environment. |
-| ✅ **Verify** | Reproduce the behaviour and eliminate false positives. |
-| 📝 **Document** | Record steps, evidence, impact and limitations. |
-| 📢 **Report** | Explain the finding clearly, including practical remediation. |
-| 🔁 **Retest** | Confirm whether the proposed fix resolves the issue. |
+<img src="assets/rule.svg" width="100%" alt="" />
 
----
-
-## `04 // FIELD PROJECTS`
+<h2><samp>&#9608;&#9617;&nbsp;&nbsp;04 &#8212; FIELD PROJECTS</samp></h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ Cerberus
-**Software Composition Analysis (SCA) CLI for CI**, scanning lockfiles against OSV.dev.
+**Cerberus**
+Software Composition Analysis (SCA) CLI for CI, scanning lockfiles against OSV.dev.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SCA](https://img.shields.io/badge/SCA-Security-FF6B6B?style=flat-square)
-![Status](https://img.shields.io/badge/Status-In%20Development-FFD166?style=flat-square)
+![Python](https://img.shields.io/badge/Python-0a0f16?style=flat-square&logo=python&logoColor=00ff9f)
+![Status](https://img.shields.io/badge/Status-In%20Development-FFD166?style=flat-square&labelColor=0a0f16)
 
 [![View Repo](https://img.shields.io/badge/→%20VIEW%20REPOSITORY-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ShankarAdhikary/Cerberus)
 
 </td>
 <td width="50%" valign="top">
 
-### 👁️ Trinetra-shield
-**Forensic AI Shield for Social Media**, built as a Chrome extension.
+**Trinetra-shield**
+Forensic AI Shield for Social Media, built as a Chrome extension.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Chrome](https://img.shields.io/badge/Chrome%20Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-00FF9C?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-0a0f16?style=flat-square&logo=javascript&logoColor=00ff9f)
+![Chrome](https://img.shields.io/badge/Chrome%20Extension-0a0f16?style=flat-square&logo=googlechrome&logoColor=00ff9f)
+![Status](https://img.shields.io/badge/Status-Active-00FF9C?style=flat-square&labelColor=0a0f16)
 
 [![View Repo](https://img.shields.io/badge/→%20VIEW%20REPOSITORY-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ShankarAdhikary/Trinetra-shield)
 
@@ -156,19 +102,19 @@ The portfolio is the companion to this README: project work, experiments and lea
 <tr>
 <td width="50%" valign="top">
 
-### 🌾 KrishiSetu
-**SIH 2026 smart agriculture advisory concept** using satellite and environmental data for irrigation guidance.
+**KrishiSetu**
+SIH 2026 smart agriculture advisory concept using satellite and environmental data for irrigation guidance.
 
 ![SIH](https://img.shields.io/badge/Smart%20India%20Hackathon-2026-FF9933?style=flat-square)
-![Stage](https://img.shields.io/badge/Stage-Concept-9B5DE5?style=flat-square)
+![Stage](https://img.shields.io/badge/Stage-Concept-a78bfa?style=flat-square&labelColor=0a0f16)
 
 </td>
 <td width="50%" valign="top">
 
-### 📚 Cyber_Security_Notes
-**Cybersecurity study notes** and technical learning material.
+**Cyber_Security_Notes**
+Cybersecurity study notes and technical learning material.
 
-![Notes](https://img.shields.io/badge/Documentation-Learning-00FF9C?style=flat-square)
+![Notes](https://img.shields.io/badge/Documentation-Learning-00FF9C?style=flat-square&labelColor=0a0f16)
 
 [![View Repo](https://img.shields.io/badge/→%20VIEW%20REPOSITORY-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ShankarAdhikary/Cyber_Security_Notes)
 
@@ -176,117 +122,70 @@ The portfolio is the companion to this README: project work, experiments and lea
 </tr>
 </table>
 
----
+<img src="assets/rule.svg" width="100%" alt="" />
 
-## `05 // ARSENAL`
+<h2><samp>&#9608;&#9617;&nbsp;&nbsp;05 &#8212; ARSENAL</samp></h2>
 
-<div align="center">
+<img src="assets/arsenal.svg" width="100%" alt="Capability matrix: web security, recon and OSINT, networking, Python and Bash, Linux, CTF problem solving" />
 
-<img src="https://skillicons.dev/icons?i=python,cpp,linux,bash,kali,git,github,vscode,docker,html,css,js&theme=dark&perline=12" alt="Technology icons" />
+<table>
+<tr><td align="right" width="170"><samp><b>LANGUAGES</b></samp></td><td>
+<img src="https://img.shields.io/badge/Python-0a0f16?style=flat-square&logo=python&logoColor=00ff9f" alt="Python" />
+<img src="https://img.shields.io/badge/C-0a0f16?style=flat-square&logo=c&logoColor=00ff9f" alt="C" />
+<img src="https://img.shields.io/badge/C++-0a0f16?style=flat-square&logo=cplusplus&logoColor=00ff9f" alt="C++" />
+<img src="https://img.shields.io/badge/Bash-0a0f16?style=flat-square&logo=gnubash&logoColor=00ff9f" alt="Bash" />
+<img src="https://img.shields.io/badge/HTML-0a0f16?style=flat-square&logo=html5&logoColor=00ff9f" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-0a0f16?style=flat-square&logo=css3&logoColor=00ff9f" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-0a0f16?style=flat-square&logo=javascript&logoColor=00ff9f" alt="JavaScript" />
+</td></tr>
+<tr><td align="right"><samp><b>PLATFORMS</b></samp></td><td>
+<img src="https://img.shields.io/badge/Kali_Linux-0a0f16?style=flat-square&logo=kalilinux&logoColor=00ff9f" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/Linux-0a0f16?style=flat-square&logo=linux&logoColor=00ff9f" alt="Linux" />
+<img src="https://img.shields.io/badge/Windows-0a0f16?style=flat-square&logo=windows&logoColor=00ff9f" alt="Windows" />
+</td></tr>
+<tr><td align="right"><samp><b>SECURITY</b></samp></td><td>
+<img src="https://img.shields.io/badge/Nmap-0a0f16?style=flat-square&logoColor=00ff9f" alt="Nmap" />
+<img src="https://img.shields.io/badge/Burp_Suite-0a0f16?style=flat-square&logo=burpsuite&logoColor=00ff9f" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/OWASP_Top_10-0a0f16?style=flat-square&logo=owasp&logoColor=00ff9f" alt="OWASP Top 10" />
+</td></tr>
+<tr><td align="right"><samp><b>DEVELOPMENT</b></samp></td><td>
+<img src="https://img.shields.io/badge/Git-0a0f16?style=flat-square&logo=git&logoColor=00ff9f" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-0a0f16?style=flat-square&logo=github&logoColor=00ff9f" alt="GitHub" />
+<img src="https://img.shields.io/badge/Docker-0a0f16?style=flat-square&logo=docker&logoColor=00ff9f" alt="Docker" />
+<img src="https://img.shields.io/badge/VS_Code-0a0f16?style=flat-square&logo=visualstudiocode&logoColor=00ff9f" alt="VS Code" />
+</td></tr>
+</table>
 
-**🐍 PROGRAMMING**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+> *A learning and working toolkit, not a claim of expert-level proficiency in every listed area.*
 
-**🖥️ PLATFORMS**
-![Kali](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+<img src="assets/rule.svg" width="100%" alt="" />
 
-**🔐 SECURITY TOOLING**
-![Burp](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
-
-**🧰 DEVELOPMENT**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
-
-| AREA | TOOLS & TOPICS |
-|:---|:---|
-| 🐍 **PROGRAMMING** | Python, C, C++, Bash; building programming fundamentals |
-| 🖥️ **PLATFORMS** | Kali Linux, Linux, Windows |
-| 🌐 **NETWORKING** | TCP/IP, DNS, HTTP/S, network fundamentals, Nmap |
-| 🕸️ **WEB SECURITY** | OWASP Top 10, Burp Suite, web application testing |
-| 🔎 **RECON & OSINT** | Google dorking, reconnaissance methodology, information gathering |
-| 🏁 **SECURITY LABS** | TryHackMe, CTF practice and guided security labs |
-| 🧰 **DEVELOPMENT** | Git, GitHub, Docker, VS Code |
-| 🎓 **LEARNING TRACKS** | Offensive Security, bug bounty methodology, digital forensics |
-
-> *This is a learning and working toolkit, not a claim of expert-level proficiency in every listed area.*
-
----
-
-## `06 // SKILL RADAR`
+<h2><samp>&#9608;&#9617;&nbsp;&nbsp;06 &#8212; TELEMETRY</samp></h2>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=B56CFF&background=00000000&center=true&vCenter=true&width=600&height=30&lines=Scanning+skill+matrix...+done." alt="Scanning" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ShankarAdhikary&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22d3ee&icon_color=00FF9C&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShankarAdhikary&layout=compact&hide_border=true&bg_color=0D1117&title_color=22d3ee&text_color=E6EDF3" alt="Top languages" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=ShankarAdhikary&hide_border=true&background=0D1117&ring=22d3ee&fire=00FF9C&currStreakLabel=22d3ee&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Contribution streak" />
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShankarAdhikary/ShankarAdhikary/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShankarAdhikary/ShankarAdhikary/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/ShankarAdhikary/ShankarAdhikary/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph consumed by a snake" />
+</picture>
 
 </div>
 
-```text
-[ WEB APP SECURITY   ] ███████░░░  70%
-[ NETWORKING         ] ██████░░░░  60%
-[ RECON / OSINT      ] ███████░░░  70%
-[ PYTHON SCRIPTING   ] ████████░░  80%
-[ LINUX / BASH       ] ███████░░░  70%
-[ CTF PROBLEM SOLVING] ██████░░░░  60%
-```
+<img src="assets/rule.svg" width="100%" alt="" />
 
-<sub>*Self-assessed snapshot for learning progress. Edit these values to match your own level.*</sub>
+<h2><samp>&#9608;&#9617;&nbsp;&nbsp;07 &#8212; CURRENT OPS</samp></h2>
 
----
-
-## `07 // LIVE THREAT FEED`
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=500&color=FF6B6B&background=00000000&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=130&lines=%5BWARN%5D+Unauthenticated+endpoints+detected+in+lab+%23042;%5BINFO%5D+Verifying+finding+against+scope+%E2%9C%93;%5BOK%5D+Evidence+preserved.+Writing+report...;%5BSYS%5D+Ready+for+next+target_" alt="Live threat feed" />
-
-</div>
-
----
-
-## `08 // TELEMETRY`
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ShankarAdhikary&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B56CFF&icon_color=00FF9C&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShankarAdhikary&layout=compact&hide_border=true&bg_color=0D1117&title_color=B56CFF&text_color=E6EDF3" alt="Most used languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=ShankarAdhikary&hide_border=true&background=0D1117&ring=B56CFF&fire=00FF9C&currStreakLabel=B56CFF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub contribution streak" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=ShankarAdhikary&theme=radical&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="GitHub trophies" />
-
-</div>
-
----
-
-## `09 // CONTRIBUTION MATRIX`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ShankarAdhikary/ShankarAdhikary/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
-
-</div>
-
----
-
-## `10 // CURRENT OPS`
-
-```text
+```console
 $ tail -f ~/ops/NOW.log
 
 [ACTIVE]  Offensive security   :: web security fundamentals and authorised lab practice
@@ -301,39 +200,39 @@ $ tail -f ~/ops/NOW.log
 <tr>
 <td width="50%" valign="top">
 
-### 🤝 OPEN TO COLLABORATE
-- 🧩 Beginner-friendly cybersecurity tools and documentation
-- 🏁 CTF practice, learning groups and writeups
-- 🕸️ Web security labs and authorised research
-- 🔎 OSINT and reconnaissance automation projects
+**Open to collaborate on**
+
+- Beginner-friendly cybersecurity tools and documentation
+- CTF practice, learning groups and writeups
+- Web security labs and authorised research
+- OSINT and reconnaissance automation projects
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ HOW I OPERATE
-- 📄 **Documentation-first:** make the process reproducible.
-- 🎯 **Scope-first:** test only with clear authorisation.
-- 🔬 **Evidence over assumptions:** verify before reporting.
-- 🛠️ **Practical over flashy:** build tools that solve a real problem.
+**How I work**
+
+- Documentation-first: make the process reproducible
+- Scope-first: test only with clear authorisation
+- Evidence over assumptions: verify before reporting
+- Practical over flashy: build tools that solve a real problem
 
 </td>
 </tr>
 </table>
 
----
+<img src="assets/rule.svg" width="100%" alt="" />
 
-## `11 // CHANNELS`
+<h2><samp>&#9608;&#9617;&nbsp;&nbsp;08 &#8212; CHANNELS</samp></h2>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-9B5DE5?style=for-the-badge&logo=vercel&logoColor=white)](https://shankar-adhikary-portfolio-2026.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adhikaryxshankar)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShankarAdhikary)
+<a href="https://shankar-adhikary-portfolio-2026.netlify.app/"><img src="https://img.shields.io/badge/OPEN_THE_FULL_PORTFOLIO-22d3ee?style=for-the-badge&logo=vercel&logoColor=white&labelColor=05070c" alt="Open the full portfolio" /></a>
+<a href="https://www.linkedin.com/in/adhikaryxshankar"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05070c" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/ShankarAdhikary"><img src="https://img.shields.io/badge/FOLLOW_ON_GITHUB-00ff9f?style=for-the-badge&logo=github&logoColor=white&labelColor=05070c" alt="Follow on GitHub" /></a>
 
-<br/>
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5DE5,50:2E0854,100:0D1117&height=140&section=footer&text=EXPLORE%20·%20TEST%20·%20UNDERSTAND%20·%20SECURE&fontSize=20&fontColor=ffffff&fontAlignY=60" alt="Footer banner" width="100%" />
-
-*End of transmission: all security testing is performed in authorised environments.*
+<img src="assets/footer.svg" width="100%" alt="End of transmission: all work shown is for authorised testing, learning and responsible research" />
 
 </div>
