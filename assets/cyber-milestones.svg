@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="326" viewBox="0 0 1200 326" role="img" aria-labelledby="t d">
+<title id="t">Competition and learning milestones — December 2026</title><desc id="d">TryHackMe: 262 rooms, 10 of 10 Side Quests, global Side Quest rank 182, 810 XP. BYPASS CTF: 71 of 89 flags and Top 80 nationwide shortlist.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1521"/><stop offset="1" stop-color="#100e1d"/></linearGradient><linearGradient id="line"><stop stop-color="#49fbc0"/><stop offset="1" stop-color="#39d9f9"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#698c9f" stroke-opacity=".09" fill="none"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="324" rx="16" fill="url(#bg)" stroke="#254456" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="322" rx="16" fill="url(#grid)"/>
+<g font-family="monospace">
+<text x="29" y="32" font-size="13" letter-spacing="2" fill="#49fbc0">● FIELD RECORD</text><text x="1170" y="32" text-anchor="end" font-size="13" fill="#8da5b7">SNAPSHOT / DEC 2026</text>
+<rect x="24" y="53" width="566" height="248" rx="11" fill="#07111c" stroke="#244151"/><rect x="610" y="53" width="566" height="248" rx="11" fill="#07111c" stroke="#244151"/>
+<text x="46" y="83" font-size="15" letter-spacing="2" fill="#49fbc0">TRYHACKME // ADVENT OF CYBER</text>
+<text x="632" y="83" font-size="15" letter-spacing="2" fill="#39d9f9">BYPASS CTF // AIT PUNE</text>
+<path d="M46 97H568M632 97H1154" stroke="#244151"/>
+<text x="46" y="153" font-size="46" font-weight="700" fill="#f1f8fc">#182</text><text x="46" y="175" font-size="12" fill="#a5b8c8">GLOBAL SIDE QUEST RANK</text>
+<text x="319" y="153" font-size="46" font-weight="700" fill="#49fbc0">10/10</text><text x="319" y="175" font-size="12" fill="#a5b8c8">SIDE QUESTS COMPLETED</text>
+<rect x="46" y="194" width="522" height="6" rx="3" fill="#19313c"/><rect x="46" y="194" width="522" height="6" rx="3" fill="url(#line)"><animate attributeName="opacity" values=".7;1;.7" dur="3s" repeatCount="indefinite"/></rect>
+<text x="46" y="238" font-size="26" fill="#f1f8fc" font-weight="700">262</text><text x="46" y="259" font-size="12" fill="#a5b8c8">ROOMS COMPLETED</text>
+<text x="319" y="238" font-size="26" fill="#f1f8fc" font-weight="700">810 XP</text><text x="319" y="259" font-size="12" fill="#a5b8c8">SIDE QUEST XP</text>
+<text x="632" y="153" font-size="46" font-weight="700" fill="#f1f8fc">TOP 80</text><text x="632" y="175" font-size="12" fill="#a5b8c8">NATIONWIDE SHORTLIST</text>
+<text x="940" y="153" font-size="46" font-weight="700" fill="#39d9f9">71/89</text><text x="940" y="175" font-size="12" fill="#a5b8c8">FLAGS CAPTURED</text>
+<rect x="632" y="194" width="522" height="6" rx="3" fill="#19313c"/><rect x="632" y="194" width="416" height="6" rx="3" fill="url(#line)"/>
+<text x="632" y="238" font-size="26" fill="#f1f8fc" font-weight="700">36 HRS</text><text x="632" y="259" font-size="12" fill="#a5b8c8">CTF DURATION</text>
+<text x="940" y="238" font-size="26" fill="#f1f8fc" font-weight="700">79.78%</text><text x="940" y="259" font-size="12" fill="#a5b8c8">COMPLETION RATE</text>
+<text x="46" y="286" font-size="11" fill="#8da5b7">SQ10 // THE SCALING OF MT. RANSUMMIT</text><text x="632" y="286" font-size="11" fill="#8da5b7">26–27 DEC 2026 // TEAM TRIALS</text>
+</g></svg>
