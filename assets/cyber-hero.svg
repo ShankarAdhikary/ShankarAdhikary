@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Shankar Adhikary — Cybersecurity portfolio</title>
+<desc id="desc">Animated cyber-terminal banner with a rotating radar and shield. Security engineering, offensive security and OSINT.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111d"/><stop offset=".58" stop-color="#080d18"/><stop offset="1" stop-color="#130e24"/></linearGradient>
+ <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#49fbc0"/><stop offset=".56" stop-color="#39d9f9"/><stop offset="1" stop-color="#ad99ff"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#18dbbb" stop-opacity=".16"/><stop offset="1" stop-color="#18dbbb" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7593ad" stroke-opacity=".10"/></pattern>
+ <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#a5f8e4" stroke-opacity=".035"/></pattern>
+ <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#49fbc0" stop-opacity="0"/><stop offset="1" stop-color="#49fbc0" stop-opacity=".28"/></linearGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="1198" height="388" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="390" fill="url(#bg)"/>
+<rect width="1200" height="390" fill="url(#grid)"/>
+<ellipse cx="948" cy="204" rx="300" ry="230" fill="url(#halo)"/>
+<path d="M0 56H1200M0 334H1200" stroke="#244151"/>
+<path d="M0 2H1200" stroke="url(#accent)" stroke-width="3"/>
+<g font-family="monospace" font-size="13" letter-spacing="2" fill="#8da5b7">
+ <circle cx="31" cy="27" r="5" fill="#fb7185"/><circle cx="48" cy="27" r="5" fill="#facc75"/><circle cx="65" cy="27" r="5" fill="#49fbc0"/>
+ <text x="90" y="32">shankar@cyberlab:~</text>
+ <circle cx="1044" cy="27" r="4" fill="#49fbc0"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+ <text x="1060" y="32" fill="#49fbc0">ONLINE</text>
+</g>
+<path d="M38 83h24M38 83v24M1162 83h-24M1162 83v24M38 308h24M38 308v-24M1162 308h-24M1162 308v-24" stroke="#47dfcb" stroke-opacity=".65" stroke-width="1.5" fill="none"/>
+<g font-family="monospace">
+ <text x="62" y="112" font-size="16" letter-spacing="3" fill="#49fbc0">$ whoami</text>
+ <text x="62" y="175" font-size="53" font-weight="700" letter-spacing="-2" fill="#f0f9ff">SHANKAR</text>
+ <text x="62" y="231" font-size="53" font-weight="700" letter-spacing="-2" fill="url(#accent)">ADHIKARY</text>
+ <rect x="345" y="192" width="12" height="39" rx="1" fill="#49fbc0"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.4s" repeatCount="indefinite"/></rect>
+ <text x="63" y="265" font-size="17" letter-spacing="1.2" fill="#d2e3ed">SECURITY ENGINEERING / OFFENSIVE SECURITY / OSINT</text>
+ <text x="63" y="298" font-size="14" fill="#8da5b7">B.Tech CSE (Cyber Security)  ·  Rashtriya Raksha University</text>
+</g>
+<g transform="translate(965 196)">
+ <circle r="116" fill="none" stroke="#36576a" stroke-dasharray="2 9"/>
+ <circle r="98" fill="none" stroke="#285463"/>
+ <circle r="76" fill="none" stroke="#285463" stroke-dasharray="4 8"/>
+ <circle r="48" fill="none" stroke="#285463"/>
+ <path d="M-105 0H105M0 -105V105" stroke="#285463" stroke-width="1"/>
+ <g><path d="M0 0L0 -98A98 98 0 0 1 85 -49Z" fill="url(#sweep)"/><path d="M0 0V-98" stroke="#49fbc0" stroke-width="2"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></g>
+ <g fill="none" stroke="#39d9f9" stroke-width="3"><path d="M-103 -28A107 107 0 0 1 -28 -103M103 28A107 107 0 0 1 28 103"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/></g>
+ <g fill="#49fbc0"><circle cx="-62" cy="-38" r="3"/><circle cx="49" cy="-61" r="4"><animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/></circle><circle cx="69" cy="32" r="3"/></g>
+ <path d="M0 -45L35 -30V4Q35 29 0 47Q-35 29 -35 4V-30Z" fill="#081825" stroke="url(#accent)" stroke-width="2.4"/>
+ <path d="M-12 -3L-3 6L14 -12" fill="none" stroke="#49fbc0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="0" y="128" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="3" fill="#86e9db">SCOPE / VERIFY</text>
+</g>
+<g font-family="monospace" font-size="13" fill="#a5b8c8">
+ <text x="39" y="366"><tspan fill="#49fbc0">●</tspan> CTF PLAYER</text><text x="233" y="366"><tspan fill="#39d9f9">●</tspan> OPEN SOURCE BUILDER</text><text x="470" y="366"><tspan fill="#ad99ff">●</tspan> SECURITY RESEARCH STUDENT</text>
+ <text x="1160" y="366" text-anchor="end" fill="#49fbc0">[ AUTHORIZED ONLY ]</text>
+</g>
+<rect width="1200" height="390" fill="url(#scan)" pointer-events="none"/>
+</g>
+<rect x="1" y="1" width="1198" height="388" rx="18" fill="none" stroke="#254456" stroke-width="2"/>
+</svg>
