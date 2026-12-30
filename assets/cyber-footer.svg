@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="94" viewBox="0 0 1200 94" role="img" aria-label="End of transmission — stay curious, test responsibly, document everything">
+<defs><linearGradient id="a"><stop stop-color="#49fbc0"/><stop offset=".5" stop-color="#39d9f9"/><stop offset="1" stop-color="#ad99ff"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="92" rx="12" fill="#09131e" stroke="#254456" stroke-width="2"/>
+<path d="M22 19H1178" stroke="#244151" stroke-width="2"/><rect x="22" y="18" width="100" height="3" rx="1.5" fill="url(#a)"><animate attributeName="x" values="22;1078;22" dur="8s" repeatCount="indefinite"/></rect>
+<g font-family="monospace"><text x="32" y="50" font-size="18" font-weight="700" fill="#49fbc0">$ exit 0</text><text x="32" y="72" font-size="12" fill="#9db4c6">STAY CURIOUS. TEST RESPONSIBLY. DOCUMENT EVERYTHING.</text><text x="1168" y="52" text-anchor="end" font-size="16" letter-spacing="2" fill="#39d9f9">SYSTEM ONLINE</text><text x="1168" y="72" text-anchor="end" font-size="12" fill="#9db4c6">SHANKAR ADHIKARY / 2026</text></g></svg>
